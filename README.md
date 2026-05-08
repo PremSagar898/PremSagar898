@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Prem Sagar 👋
 
-<!--
-**PremSagar898/PremSagar898** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Java Full Stack Developer
 
-Here are some ideas to get you started:
+I am passionate about building scalable web applications and solving real-world problems using Java and modern web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Skills
+- Java
+- Spring Boot
+- React.js
+- JavaScript
+- MySQL
+- HTML/CSS
+- Git & GitHub
+
+### 💻 Projects
+- Online Voting System
+- ATM Interface
+- Digital Library Management
+- Used Cars Price Prediction
+
+### 📈 Currently Learning
+- System Design
+- Advanced DSA
+- Full Stack Development
+
+### 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/prem-sagar-ajmira-498a46260
+- Email: premsagarajmira@gmail.com
